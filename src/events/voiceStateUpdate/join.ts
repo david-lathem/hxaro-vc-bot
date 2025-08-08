@@ -62,8 +62,6 @@ export default async (oldState: VoiceState, newState: VoiceState) => {
       embeds: [createVCEmbed()],
       components: [createVCButtons()],
     });
-
-    await workOnStreak(newState.channel, member);
   } catch (error) {
     console.error(error);
   }
